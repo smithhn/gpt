@@ -1,2 +1,1 @@
-Front cover images of the books
-Generated using CoverJig for publishing via Amazon KDP
+Front cover images of the books, created using CoverJig for publishing via Amazon KDP
